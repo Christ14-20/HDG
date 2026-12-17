@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Huile Rouge Manager",
+    "slug": "huile-rouge-manager",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "huile-rouge-manager",
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-sharing"
+    ],
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "gn.hdg.huilerougemanager"
+    },
+    "android": {
+      "package": "gn.hdg.huilerougemanager",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-sharing"
+    ]
+  }
+}

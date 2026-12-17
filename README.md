@@ -28,6 +28,21 @@ Tests :
 npm test
 ```
 
+## Application native Expo
+Le projet React Native se trouve dans `apps/mobile`.
+
+```bash
+npm run mobile:typecheck
+npm run mobile:test
+npm run mobile:start
+npm run mobile:android-apk
+npm run mobile:ios
+```
+
+Documentation native :
+- [Migration native](docs/MIGRATION_NATIVE.md)
+- [Installation Android et iOS](docs/INSTALLATION_NATIVE.md)
+
 ## Hors ligne
 Les données sont enregistrées dans IndexedDB sur chaque appareil. Le Service Worker met en cache l'application après le premier chargement HTTPS ou sur `localhost`. Une sauvegarde JSON vérifiée est disponible dans **Menu > Sauvegarde**.
 
